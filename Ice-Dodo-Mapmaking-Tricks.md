@@ -1,3 +1,5 @@
+[Go to Mapmaking Utilities site](https://applefishpear.github.io/maputils)
+
 # Ice Dodo Mapmaking Tricks
 
 ## Materials and Colours
